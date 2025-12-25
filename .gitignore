@@ -1,0 +1,29 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# --- SQLite ---
+database.db
+*.sqlite3
+
+# --- Logs ---
+*.log
+
+# --- PyCharm ---
+.idea/
+
+# --- Selenium ---
+*.png
+*.jpg
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+# --- Config ---
+bot/config.py
+.env
